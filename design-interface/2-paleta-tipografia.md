@@ -49,7 +49,7 @@ A paleta-base tem seis valores: `#3DCC8E`, `#00C68E`, `#03B898`, `#4A4A4A`, `#D6
 
 Todos os pares de texto passam do nível AA (4,5:1) e a maioria chega ao AAA (7:1). O branco sobre `#00C68E` tem só 2,2:1, por isso o texto dos botões usa o verde-floresta `#06281D`.
 
-<img src="img/contraste-webaim.png" alt="Teste de contraste no WebAIM" width="300">
+<img src="img/contraste-wcag.png" alt="Teste de contraste no WebAIM" width="300">
 
 *Teste dos pares principais no WebAIM Contrast Checker.*
 
