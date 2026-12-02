@@ -359,9 +359,8 @@ longo do aplicativo.
   10                      Não há telas de erro    Criar os estados de
                           para CPF, código e      erro necessários.
                           senha.                  
-  -----------------------------------------------------------------------
-  
 
+                        
 ## 10. Conferência dos requisitos da entrega
 
   -----------------------------------------------------------------------
