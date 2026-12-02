@@ -132,5 +132,3 @@ Imagens de floresta amazônica ajudaram a definir o **tom de verde** e o clima a
 *As cinco telas do onboarding nos dois temas.*
 
 ---
-
-<sub>As imagens do Booking.com, do Airbnb e do Material Design pertencem aos seus respectivos donos e são usadas aqui apenas como referência de estudo.</sub>
