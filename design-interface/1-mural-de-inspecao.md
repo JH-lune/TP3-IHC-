@@ -1,8 +1,5 @@
 # Mural de inspiração
 
-## Objetivo
-Esta pasta reúne as referências visuais que orientaram o estilo e o clima do LocH. O app busca transmitir **acolhimento**, **modernidade**, **ar amazônico** e **confiança na escolha**.
-
 ## O que o LocH quer transmitir
 
 | Sensação | Como aparece no design |
