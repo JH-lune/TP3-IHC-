@@ -131,4 +131,3 @@ Imagens de floresta amazônica ajudaram a definir o **tom de verde** e o clima a
 
 *As cinco telas do onboarding nos dois temas.*
 
----
