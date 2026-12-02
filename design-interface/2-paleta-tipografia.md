@@ -64,10 +64,13 @@ Todos os pares de texto passam do nível AA (4,5:1) e a maioria chega ao AAA (7:
 
 Ambas são do Google Fonts e têm licença SIL Open Font License.
 
-<img src="img/fontes-poppins-nunito.png" alt="Amostra das fontes Poppins e Nunito" width="300">
+<img src="img/fonte-poppins.jpg" alt="Amostra da fonte Poppins" width="260">
 
-*Poppins nos títulos e Nunito no corpo de texto.*
+*Poppins nos títulos, botões e preços.*
 
+<img src="img/fonte-nunito.jpg" alt="Amostra da fonte Nunito" width="260">
+
+*Nunito no corpo de texto, rótulos e chips.*
 ### Escala usada nas telas
 
 | Elemento | Estilo |
