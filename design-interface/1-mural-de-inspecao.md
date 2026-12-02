@@ -1,5 +1,8 @@
 # Mural de inspiração
 
+## Objetivo
+Esta pasta reúne as referências visuais que orientaram o estilo e o clima do LocH. O app busca transmitir **acolhimento**, **modernidade**, **ar amazônico** e **confiança na escolha**.
+
 ## O que o LocH quer transmitir
 
 | Sensação | Como aparece no design |
@@ -12,31 +15,37 @@
 ## Referência principal: Booking.com
 O Booking.com foi a principal inspiração para a **estrutura de busca e listagem**. Aproveitamos a lógica de ofertas em rolagem vertical, o cartão com foto de destaque e preço visível, a barra de filtros no topo, o contador de resultados e a alternância entre lista e mapa.
 
-![Listagem e busca do Booking.com](img/booking-listagem.jpg)
+<img src="img/booking-listagem.jpg" alt="Listagem e busca do Booking.com" width="260">
+
 *Listagem de hotéis e tela de busca: cartões com foto grande, preço em destaque, filtros no topo e botão de mapa.*
 
-![Resultados do Booking.com com filtros e contador](img/booking-resultados.png)
+<img src="img/booking-resultados.png" alt="Resultados do Booking.com com filtros e contador" width="260">
+
 *Contador de resultados ("100 Properties found") e filtros (Sort, Filter, Map), que inspiraram o "12 imóveis encontrados" e os chips de filtro do LocH.*
 
 ## Referência complementar: Airbnb
 O Airbnb inspirou a **identidade visual simples**: símbolo branco de traço fino sobre fundo de cor única, em um quadrado de cantos arredondados. Também serviu de referência para o padrão de **mapa com preços** e para o uso de foto grande nos anúncios.
 
-![Logotipo do Airbnb](img/airbnb-logo.png)
+<img src="img/airbnb-logo.png" alt="Logotipo do Airbnb" width="120">
+
 *Logo do Airbnb: símbolo de traço único sobre fundo de cor sólida e cantos arredondados.*
 
 ## Material Design 3
 O Material Design 3 (m3.material.io), recomendado pelo professor, foi a base para os fundamentos de **cor, tipografia, componentes e ícones** (Material Symbols).
 
-![Material Design 3](img/material-design-3.png)
+<img src="img/material-design-3.png" alt="Material Design 3" width="320">
+
 *Página de fundamentos do Material Design 3 usada como referência.*
 
 ## Natureza amazônica
 Imagens de floresta amazônica ajudaram a definir o tom de verde e o clima acolhedor do app.
 
-![Floresta amazônica 1](img/amazonia-1.jpg)
+<img src="img/amazonia-1.jpg" alt="Floresta amazônica 1" width="220">
+
 *Referência de tom de verde e atmosfera natural.*
 
-![Floresta amazônica 2](img/amazonia-2.jpg)
+<img src="img/amazonia-2.jpg" alt="Floresta amazônica 2" width="220">
+
 *Referência de tom de verde e atmosfera natural.*
 
 ## Comparação entre as referências e o LocH
@@ -52,19 +61,22 @@ Imagens de floresta amazônica ajudaram a definir o tom de verde e o clima acolh
 
 ## O app LocH
 
-![Ícone do LocH](img/loch-icone.jpg)
+<img src="img/loch-icone.jpg" alt="Ícone do LocH" width="100">
+
 *Ícone do LocH: casa de traço simples sobre fundo verde, seguindo o mesmo princípio de simplicidade do Airbnb.*
 
-![Boas-vindas do LocH no tema claro](img/loch-boas-vindas-claro.png)
-![Boas-vindas do LocH no tema escuro](img/loch-boas-vindas-escuro.png)
+<img src="img/loch-boas-vindas-claro.png" alt="Boas-vindas do LocH no tema claro" width="180"> <img src="img/loch-boas-vindas-escuro.png" alt="Boas-vindas do LocH no tema escuro" width="180">
+
 *Tela de boas-vindas nos temas claro e escuro, com painel em formato de folha, logotipo e verde como cor principal.*
 
-![Busca do LocH](img/loch-busca-claro.png)
+<img src="img/loch-busca-claro.png" alt="Busca do LocH" width="180">
+
 *Busca com filtros e contador de resultados, inspirada no Booking.com.*
 
-![Mapa do LocH](img/loch-mapa-claro.png)
+<img src="img/loch-mapa-claro.png" alt="Mapa do LocH" width="180">
+
 *Alternância entre lista e mapa, com preços e a marcação da UFAM.*
 
-![Onboarding do LocH no tema claro](img/loch-onboarding-claro.png)
-![Onboarding do LocH no tema escuro](img/loch-onboarding-escuro.png)
+<img src="img/loch-onboarding-claro.png" alt="Onboarding do LocH no tema claro" width="180"> <img src="img/loch-onboarding-escuro.png" alt="Onboarding do LocH no tema escuro" width="180">
+
 *As cinco telas do onboarding nos dois temas.*
