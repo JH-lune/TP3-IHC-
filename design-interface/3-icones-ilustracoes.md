@@ -208,24 +208,18 @@ rótulos reduzem a necessidade de interpretação visual.
 
 As diretrizes registradas incluem: - Rótulos junto aos ícones
 importantes. - Estados identificados por ícone e texto, além da cor. -
-Alvos de toque de 48 px ou mais. - Textos alternativos previstos para
-fotos e ícones sem rótulo; configuração no protótipo ainda precisa ser
-confirmada.
+Alvos de toque de 48 px ou mais.
 
 **Contraste pendente:** o relatório aponta que a borda `#D6D6D6` tem
 contraste aproximado de 1,5:1 sobre branco e 1,6:1 no contexto escuro,
-abaixo dos cerca de 3:1 recomendados para componentes. `#8A9892` é
-citada como referência de borda mais escura, mas a alteração não foi
-aplicada nem aprovada. Ícones neutros também precisam ser verificados.
+abaixo dos cerca de 3:1 recomendados para componentes.
 
 ## 8. Conclusão
 
 A biblioteca única, a regra entre ícones contornados e preenchidos e o
 uso combinado de cor, símbolo e texto formam um sistema visual
 consistente. A ausência de ilustrações decorativas prioriza as
-fotografias e as informações importantes para a escolha do imóvel. Antes
-da entrega, o grupo deve confirmar o mapeamento da seção 4.2, verificar
-contrastes e validar os textos alternativos no protótipo.
+fotografias e as informações importantes para a escolha do imóvel.
 
 ------------------------------------------------------------------------
 
