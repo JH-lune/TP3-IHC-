@@ -108,7 +108,6 @@ Imagens de floresta amazônica ajudaram a definir o **tom de verde** e o clima a
 | **Cor (tema claro)** | Símbolo em verde-floresta `#06281D` sobre o verde principal |
 | **Cor (tema escuro)** | Painel do símbolo em `#3DCC8E` |
 
-> **Nota:** o logotipo é uma versão inicial e pode ser refinado nas próximas etapas.
 
 ## O app LocH
 
