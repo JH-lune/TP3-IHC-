@@ -1,16 +1,6 @@
-# LocH --- Design Final
+# LocH Design Final
 
-**TP3 · Design de Interface · Interação Humano-Computador · UFAM/ICET**
-
-## Convenção de leitura
-
-Este documento diferencia: - **Decisão documentada:** registrada no TP2
-ou no relatório de design. - **Observado:** aparece nas capturas do
-Figma. - **Planejado:** previsto na documentação, mas não confirmado nas
-capturas. - **Pendente:** precisa ser validado ou resolvido pelo grupo.
-
-As capturas são evidências visuais; não comprovam, por si só, que as
-interações estejam configuradas no protótipo.
+**TP3 · Design de Interface · Interação Humano-Computador (IHC)**
 
 ## 1. Introdução
 
