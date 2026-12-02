@@ -77,7 +77,7 @@ Todos os pares de texto passam do nível AA (4,5:1) e a maioria chega ao AAA (7:
 | AA | 4,5:1 | Todos os pares de texto, nos dois temas |
 | AAA | 7:1 | Texto principal, texto secundário e texto do botão, nos dois temas, além de link, selos e erro no tema escuro |
 
-<img src="img/contraste-webaim.png" alt="Teste de contraste no WebAIM" width="300">
+<img src="img/contraste-wcag.png" alt="Teste de contraste no WebAIM" width="300">
 
 *Teste dos pares principais no WebAIM Contrast Checker.*
 
