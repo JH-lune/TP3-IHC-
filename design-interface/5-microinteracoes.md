@@ -30,7 +30,7 @@ O acesso facilitado a essas informações contribui para uma experiência de mor
 
 ## 3. Botão de Continuar
 
-<!-- GIF 3: Inserir GIF do botão de continuar -->
+<img width="480" height="872" alt="botao-continuar" src="https://github.com/user-attachments/assets/da8dafbd-27b3-4fd8-ab17-a5963e2345a6" />
 
 Presente na maioria das etapas do sistema, o botão de continuar permite que o usuário avance pelo processo de forma clara e progressiva.
 
@@ -40,7 +40,7 @@ A microinteração oferece um fluxo de navegação consistente, ajudando o usuá
 
 ## 4. Navegação por Deslizamento Lateral
 
-<!-- GIF 4: Inserir GIF da navegação lateral entre as seções -->
+<img width="480" height="860" alt="arrastar-para-o-lado" src="https://github.com/user-attachments/assets/03b47388-4846-4b7e-8253-972a5080ccb6" />
 
 O gesto de deslizar para os lados permite alternar rapidamente entre as seções **Buscar**, **Favoritos**, **Solicitações** e **Perfil**.
 
@@ -50,7 +50,7 @@ Essa interação torna a navegação mais dinâmica e prática, reduzindo a nece
 
 ## 5. Alternância entre Lista e Mapa
 
-<!-- GIF 5: Inserir GIF da alternância entre lista e mapa -->
+<img width="472" height="850" alt="lista-mapa-localizacao" src="https://github.com/user-attachments/assets/778c8f1d-0864-47b8-a072-c7afb57fc533" />
 
 Na seção de busca de imóveis, o usuário pode alternar entre a visualização em lista e a visualização em mapa.
 
