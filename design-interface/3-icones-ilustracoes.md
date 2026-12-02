@@ -32,131 +32,64 @@ do aplicativo. Também é uma das fontes sugeridas no enunciado.
 
 ### 4.1. Mapeamento definido pelo grupo
 
-  ------------------------------------------------------------------------
-  Função                  Ícone                    Aplicação observada
-  ----------------------- ------------------------ -----------------------
-  Busca e localização     `search`, `location_on`  Aba Buscar e campo
-                                                   Região
-
-  Referência à UFAM       `school`                 Selo de distância e
-                                                   marcador no mapa
-
-  Favoritos               `favorite`               Cards, detalhes e aba
-                                                   Favoritos
-
-  Lista e mapa            `view_agenda`, `map`     Alternância Lista/Mapa
-
-  Navegação               `arrow_back`, `close`    Voltar e remover chips
-
-  Galeria                 `chevron_left`,          Fotos anterior/próxima
-                          `chevron_right`          
-
-  Expandir/recolher       `keyboard_arrow_down`,   Seções expansíveis
-                          `keyboard_arrow_up`      
-
-  Mais opções             `more_vert`              Cabeçalho do chat
-
-  Editar/excluir          `edit`, `delete`         Gerenciamento de
-                                                   anúncios
-
-  Conversa                `chat`, `forum`          Chat e onboarding
-
-  Agendamento             `calendar_month`,        Agendar visita e
-                          `event`                  confirmação
-
-  Solicitações            `event_note`             Aba Solicitações
-
-  Em espera               `schedule`,              Estado Em análise
-                          `pending_actions`        
-
-  Sucesso                 `check`, `check_circle`, Validações e
-                          `task_alt`               confirmações
-
-  Serviços inclusos       `water_drop`, `wifi`,    Água, internet e
-                          `bolt`                   energia
-
-  Tipo de visita          `apartment`, `videocam`  Presencial ou por vídeo
-
-  Local de moradia        `home`, `luggage`        Moro aqui / em outra
-                                                   cidade
-
-  Contato e privacidade   `contact_emergency`,     Contato de emergência e
-                          `lock`                   privacidade (a
-                                                   confirmar)
-
-  Informação              `info`                   Textos de apoio
-
-  Perfil e acessibilidade `person`,                Perfil e acessibilidade
-                          `accessibility_new`      
-
-  Aparência               `contrast`, `dark_mode`, Aparência e tema
-                          `light_mode`             
-  ------------------------------------------------------------------------
+| Função | Ícone | Aplicação observada |
+|---|---|---|
+| Busca e localização | `search`, `location_on` | Aba Buscar e campo Região |
+| Referência à UFAM | `school` | Selo de distância e marcador no mapa |
+| Favoritos | `favorite` | Cards, detalhes e aba Favoritos |
+| Lista e mapa | `view_agenda`, `map` | Alternância Lista/Mapa |
+| Navegação | `arrow_back`, `close` | Voltar e remover chips |
+| Galeria | `chevron_left`, `chevron_right` | Fotos anterior/próxima |
+| Expandir/recolher | `keyboard_arrow_down`, `keyboard_arrow_up` | Seções expansíveis |
+| Mais opções | `more_vert` | Cabeçalho do chat |
+| Editar/excluir | `edit`, `delete` | Gerenciamento de anúncios |
+| Conversa | `chat`, `forum` | Chat e onboarding |
+| Agendamento | `calendar_month`, `event` | Agendar visita e confirmação |
+| Solicitações | `event_note` | Aba Solicitações |
+| Em espera | `schedule`, `pending_actions` | Estado Em análise |
+| Sucesso | `check`, `check_circle`, `task_alt` | Validações e confirmações |
+| Serviços inclusos | `water_drop`, `wifi`, `bolt` | Água, internet e energia |
+| Tipo de visita | `apartment`, `videocam` | Presencial ou por vídeo |
+| Local de moradia | `home`, `luggage` | Moro aqui / em outra cidade |
+| Contato e privacidade | `contact_emergency`, `lock` | Contato de emergência e privacidade (a confirmar) |
+| Informação | `info` | Textos de apoio |
+| Perfil e acessibilidade | `person`, `accessibility_new` | Perfil e acessibilidade |
+| Aparência | `contrast`, `dark_mode`, `light_mode` | Aparência e tema |
 
 ### 4.2. Ícones observados que precisam de confirmação
 
-As capturas também mostram elementos que ainda não constam do mapeamento
-oficial do grupo:
+As capturas também mostram elementos que ainda não constam do mapeamento oficial do grupo:
 
-  --------------------------------------------------------------------------
-  Elemento                Tela                    Ícone provável ou situação
-  ----------------------- ----------------------- --------------------------
-  Seta para a direita     Onboarding              `arrow_forward`
+| Elemento | Tela | Ícone provável ou situação |
+|---|---|---|
+| Seta para a direita | Onboarding | `arrow_forward` |
+| Mostrar/ocultar senha | Criar acesso | `visibility_off` |
+| Requisitos de senha | Criar acesso | `radio_button_unchecked` |
+| Enviar mensagem | Chat | `send` |
+| Marcador de imagem | Cards/detalhes | `image` |
+| Seções de dados pessoais, contato, ocupação e foto | Seus dados | A definir |
+| Características e segurança | Detalhes do imóvel | A definir |
+| Preferências, sair da conta, tipo de imóvel, agendamento e filtros | Diversas | A definir |
 
-  Mostrar/ocultar senha   Criar acesso            `visibility_off`
-
-  Requisitos de senha     Criar acesso            `radio_button_unchecked`
-
-  Enviar mensagem         Chat                    `send`
-
-  Marcador de imagem      Cards/detalhes          `image`
-
-  Seções de dados         Seus dados              A definir
-  pessoais, contato,                              
-  ocupação e foto                                 
-
-  Características e       Detalhes do imóvel      A definir
-  segurança                                       
-
-  Preferências, sair da   Diversas                A definir
-  conta, tipo de imóvel,                          
-  agendamento e filtros                           
-  --------------------------------------------------------------------------
-
-**Pendência:** confirmar esses elementos com o grupo antes de
-incorporá-los ao mapeamento oficial.
+**Pendência:** confirmar esses elementos com o grupo antes de incorporá-los ao mapeamento oficial.
 
 ## 5. Consistência semântica e feedbacks
 
-A regra visual é: ícone contornado representa o estado padrão; ícone
-preenchido representa o estado ativo ou confirmado.
+A regra visual é: ícone contornado representa o estado padrão; ícone preenchido representa o estado ativo ou confirmado.
 
-  -----------------------------------------------------------------------
-  Elemento                Padrão                  Ativo/confirmado
-  ----------------------- ----------------------- -----------------------
-  Favorito                Coração contornado      Coração preenchido
+| Elemento | Padrão | Ativo/confirmado |
+|---|---|---|
+| Favorito | Coração contornado | Coração preenchido |
+| Navegação | Ícone contornado | Ícone preenchido sobre fundo verde-claro |
+| Validação | Círculo vazio | Círculo com check |
 
-  Navegação               Ícone contornado        Ícone preenchido sobre
-                                                  fundo verde-claro
+Manter o mesmo símbolo para a mesma ação reduz ambiguidades e evita que o usuário precise reaprender seu significado em cada tela.
 
-  Validação               Círculo vazio           Círculo com check
-  -----------------------------------------------------------------------
-
-Manter o mesmo símbolo para a mesma ação reduz ambiguidades e evita que
-o usuário precise reaprender seu significado em cada tela.
-
-  -----------------------------------------------------------------------
-  Cor                     Significado             Reforço visual
-  ----------------------- ----------------------- -----------------------
-  Verde                   Ativo ou sucesso        Ícone e texto, como
-                                                  "Visita agendada"
-
-  Âmbar                   Pendência ou análise    Relógio e "Aguardando
-                                                  resposta do locador"
-
-  Vermelho                Erro ou cancelamento    Texto explícito da ação
-                                                  ou do estado
-  -----------------------------------------------------------------------
+| Cor | Significado | Reforço visual |
+|---|---|---|
+| Verde | Ativo ou sucesso | Ícone e texto, como "Visita agendada" |
+| Âmbar | Pendência ou análise | Relógio e "Aguardando resposta do locador" |
+| Vermelho | Erro ou cancelamento | Texto explícito da ação ou do estado |
 
 Os estados são comunicados por cor, ícone e texto, não apenas pela cor.
 Outros exemplos de comunicação são os ícones de água, internet e
@@ -209,10 +142,6 @@ rótulos reduzem a necessidade de interpretação visual.
 As diretrizes registradas incluem: - Rótulos junto aos ícones
 importantes. - Estados identificados por ícone e texto, além da cor. -
 Alvos de toque de 48 px ou mais.
-
-**Contraste pendente:** o relatório aponta que a borda `#D6D6D6` tem
-contraste aproximado de 1,5:1 sobre branco e 1,6:1 no contexto escuro,
-abaixo dos cerca de 3:1 recomendados para componentes.
 
 ## 8. Conclusão
 
