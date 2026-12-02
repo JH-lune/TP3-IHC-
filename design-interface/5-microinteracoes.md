@@ -1,6 +1,6 @@
 # Microinterações do Sistema
 
-As microinterações são pequenos detalhes de interface que tornam a navegação mais intuitiva, acessível e agradável. Neste sistema, elas foram pensadas para facilitar a experiência de pessoas que buscam um imóvel para morar, especialmente estudantes universitários que precisam encontrar um lugar seguro e adequado durante sua jornada acadêmica.
+As microinterações são pequenos detalhes de interface que tornam a navegação mais intuitiva, acessível e agradável. Dentro do LocH, elas foram pensadas para facilitar a experiência de pessoas que buscam um imóvel para morar, especialmente estudantes universitários que precisam encontrar um lugar seguro e adequado durante sua jornada acadêmica.
 
 Cada interação contribui para uma experiência mais simples, funcional e acolhedora.
 
@@ -32,7 +32,7 @@ O acesso facilitado a essas informações contribui para uma experiência de mor
 
 <img width="480" height="872" alt="botao-continuar" src="https://github.com/user-attachments/assets/da8dafbd-27b3-4fd8-ab17-a5963e2345a6" />
 
-Presente na maioria das etapas do sistema, o botão de continuar permite que o usuário avance pelo processo de forma clara e progressiva.
+Presente na maioria das etapas do LocH, o botão de continuar permite que o usuário avance pelo processo de forma clara e progressiva.
 
 A microinteração oferece um fluxo de navegação consistente, ajudando o usuário a compreender cada etapa e a concluir seu cadastro ou solicitação sem dificuldades desnecessárias.
 
@@ -62,6 +62,6 @@ Essa funcionalidade facilita a tomada de decisão, especialmente para estudantes
 
 ## Objetivo das Microinterações
 
-Cada microinteração foi desenvolvida com o propósito de tornar o sistema mais acessível, intuitivo e funcional, oferecendo suporte às necessidades de quem busca um imóvel para morar.
+Cada microinteração foi desenvolvida com o propósito de tornar o LocH mais acessível, intuitivo e funcional, oferecendo suporte às necessidades de quem busca um imóvel para morar.
 
 Mais do que elementos visuais, essas interações contribuem para uma experiência de uso mais segura, organizada e eficiente.
