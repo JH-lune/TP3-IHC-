@@ -1,6 +1,6 @@
-# LocH --- Ícones e Ilustrações
+# LocH - Ícones e Ilustrações
 
-**TP3 · Design de Interface · Interação Humano-Computador · UFAM/ICET**
+**TP3 · Design de Interface · Interação Humano-Computador (IHC)**
 
 ## 1. Introdução
 
