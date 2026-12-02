@@ -389,23 +389,6 @@ longo do aplicativo.
   final                               
   -----------------------------------------------------------------------
 
-As evidências de pesquisa (9, 11 e 12 de 13 participantes) vêm do TP2;
-os textos de interface, das capturas; e os valores de contraste, do
-relatório de design. Os números não foram recalculados.
-
-**Não apresentar como concluídos:** transições do protótipo,
-configuração de textos alternativos/leitor de tela, correção do
-contraste das bordas, telas de erro e fluxo completo do locador.
-
-## 11. Conclusão
-
-O design do LocH traduz as decisões do TP2 ao destacar custo total,
-localização, distância da UFAM e acompanhamento do aluguel. Há
-evidências para as heurísticas H1 a H8 e H10; H9 permanece parcial.
-Antes da entrega, o grupo deve validar o protótipo, resolver as
-divergências, revisar contrastes e completar ou justificar os fluxos
-ainda não demonstrados.
-
 ------------------------------------------------------------------------
 
 **Referências:** Nielsen, J. *10 Usability Heuristics for User Interface
