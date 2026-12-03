@@ -8,7 +8,7 @@ Cada interação contribui para uma experiência mais simples, funcional e acolh
 
 ## 1. Alternância entre Tema Claro e Escuro
 
-<img width="472" height="848" alt="claro-escuro" src="https://github.com/user-attachments/assets/d4d69e05-1baf-48b9-b9ee-79b8ece0f782" />
+<img width="472" height="848" alt="claro-escuro" src="./gifs/claro-escuro.gif" />
 
 A possibilidade de alternar entre os temas claro e escuro proporciona maior conforto visual e acessibilidade, permitindo que o usuário escolha a aparência mais adequada às suas preferências e condições de iluminação.
 
@@ -16,9 +16,9 @@ Essa funcionalidade contribui para uma navegação mais confortável em diferent
 
 ---
 
-## 2. Barra Reclinável de Dados de Emergência
+## 2. Barra Expansível de Dados de Emergência
 
-<img width="472" height="848" alt="barra-reclinavel" src="https://github.com/user-attachments/assets/e8c6f035-9f25-4696-8871-b88c5c8e0199" />
+<img width="472" height="848" alt="barra-reclinavel" src="./gifs/barra-reclinavel.gif" />
 
 A barra expansível permite que o usuário consulte e preencha informações importantes para situações de emergência de maneira organizada e intuitiva.
 
@@ -30,9 +30,9 @@ O acesso facilitado a essas informações contribui para uma experiência de mor
 
 ## 3. Botão de Continuar
 
-<img width="480" height="872" alt="botao-continuar" src="https://github.com/user-attachments/assets/da8dafbd-27b3-4fd8-ab17-a5963e2345a6" />
+<img width="480" height="872" alt="botao-continuar" src="./gifs/botao-continuar.gif" />
 
-Presente na maioria das etapas do LocH, o botão de continuar permite que o usuário avance pelo processo de forma clara e progressiva.
+Presente na maioria das etapas do LocH, o botão de continuar permite que o usuário avance pelo processo de forma clara e progressiva, com animação rápida.
 
 A microinteração oferece um fluxo de navegação consistente, ajudando o usuário a compreender cada etapa e a concluir seu cadastro ou solicitação sem dificuldades desnecessárias.
 
@@ -40,7 +40,7 @@ A microinteração oferece um fluxo de navegação consistente, ajudando o usuá
 
 ## 4. Navegação por Deslizamento Lateral
 
-<img width="480" height="860" alt="arrastar-para-o-lado" src="https://github.com/user-attachments/assets/03b47388-4846-4b7e-8253-972a5080ccb6" />
+<img width="480" height="860" alt="arrastar-para-o-lado" src="./gifs/arrastar-para-o-lado.gif" />
 
 O gesto de deslizar para os lados permite alternar rapidamente entre as seções **Buscar**, **Favoritos**, **Solicitações** e **Perfil**.
 
@@ -50,11 +50,11 @@ Essa interação torna a navegação mais dinâmica e prática, reduzindo a nece
 
 ## 5. Alternância entre Lista e Mapa
 
-<img width="472" height="850" alt="lista-mapa-localizacao" src="https://github.com/user-attachments/assets/778c8f1d-0864-47b8-a072-c7afb57fc533" />
+<img width="472" height="850" alt="lista-mapa-localizacao" src="./gifs/lista-mapa-localizacao.gif" />
 
 Na seção de busca de imóveis, o usuário pode alternar entre a visualização em lista e a visualização em mapa.
 
-A lista permite comparar as opções disponíveis de maneira organizada, enquanto o mapa ajuda a compreender a localização dos imóveis e sua proximidade com universidades, pontos de transporte e outros locais importantes.
+A lista permite comparar as opções disponíveis de maneira organizada, enquanto o mapa ajuda a compreender a localização dos imóveis e sua proximidade com a UFAM, pontos de transporte e outros locais importantes, pontos de transporte e outros locais importantes.
 
 Essa funcionalidade facilita a tomada de decisão, especialmente para estudantes que estão procurando moradia em uma cidade nova.
 
