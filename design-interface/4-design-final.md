@@ -32,7 +32,11 @@ acessibilidade.
 
 ## 3. Protótipo interativo
 
-**Link do protótipo no Figma:** https://www.figma.com/design/A2EmRwMBofyqvxjWCSVBf2/Sem-t%C3%ADtulo?node-id=0-1&p=f&t=M6bKpOiOrKj8cCMw-0
+**Link do protótipo do onboarding:** [Acessar fluxo de onboarding no Figma](https://www.figma.com/proto/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=6-4493&p=f&t=9IuetM505qzERbq0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A4493&show-proto-sidebar=1)
+
+**Link do protótipo (claro):** [Acessar protótipo no tema claro](https://www.figma.com/proto/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=11-14377&t=XMg6TUHCGgVUctP1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A14377&show-proto-sidebar=1)
+
+**Link do protótipo (escuro):** [Acessar protótipo no tema escuro](https://www.figma.com/proto/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=11-14440&t=IIlZmOpFDnWyk03v-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A14440&show-proto-sidebar=1)
 
 O protótipo do LocH foi desenvolvido no Figma com os fluxos de navegação e as interações previstos para a solução, incluindo o fluxo de tutorial (*onboarding*) organizado separadamente para permitir a visualização completa de sua sequência de telas e interações. Embora as imagens apresentadas neste documento sejam capturas estáticas utilizadas para ilustrar as telas, o protótipo possui as transições e alterações correspondentes, permitindo visualizar a navegação entre as etapas e o comportamento dos elementos da interface.
 
