@@ -51,27 +51,10 @@ do aplicativo. Também é uma das fontes sugeridas no enunciado.
 | Serviços inclusos | `water_drop`, `wifi`, `bolt` | Água, internet e energia |
 | Tipo de visita | `apartment`, `videocam` | Presencial ou por vídeo |
 | Local de moradia | `home`, `luggage` | Moro aqui / em outra cidade |
-| Contato e privacidade | `contact_emergency`, `lock` | Contato de emergência e privacidade (a confirmar) |
+| Contato e privacidade | `contact_emergency`, `lock` | Contato de emergência e privacidade |
 | Informação | `info` | Textos de apoio |
 | Perfil e acessibilidade | `person`, `accessibility_new` | Perfil e acessibilidade |
 | Aparência | `contrast`, `dark_mode`, `light_mode` | Aparência e tema |
-
-### 4.2. Ícones observados que precisam de confirmação
-
-As capturas também mostram elementos que ainda não constam do mapeamento oficial do grupo:
-
-| Elemento | Tela | Ícone provável ou situação |
-|---|---|---|
-| Seta para a direita | Onboarding | `arrow_forward` |
-| Mostrar/ocultar senha | Criar acesso | `visibility_off` |
-| Requisitos de senha | Criar acesso | `radio_button_unchecked` |
-| Enviar mensagem | Chat | `send` |
-| Marcador de imagem | Cards/detalhes | `image` |
-| Seções de dados pessoais, contato, ocupação e foto | Seus dados | A definir |
-| Características e segurança | Detalhes do imóvel | A definir |
-| Preferências, sair da conta, tipo de imóvel, agendamento e filtros | Diversas | A definir |
-
-**Pendência:** confirmar esses elementos com o grupo antes de incorporá-los ao mapeamento oficial.
 
 ## 5. Consistência semântica e feedbacks
 
@@ -100,26 +83,26 @@ energia, que identificam o que está incluso no valor (aspecto usado por
 
 
 <p align="center">
-  <img src="./imagens/detalhes-imovel.png" alt="Tela de detalhes do imóvel com ícones de serviços, favorito e chat" width="330">
+  <img src="./img/detalhes-imovel.png" alt="Tela de detalhes do imóvel com ícones de serviços, favorito e chat" width="330">
 </p>
 
-<p align="center"><em>Figura 2 — Aplicação dos ícones na tela de detalhes do imóvel.</em></p>
+<p align="center"><em>Figura 1 — Aplicação dos ícones na tela de detalhes do imóvel.</em></p>
 
 
 
 <p align="center">
-  <img src="./imagens/solicitacoes.png" alt="Tela de solicitações com estados de visita agendada, em análise e proposta aprovada" width="330">
+  <img src="./img/solicitacoes.png" alt="Tela de solicitações com estados de visita agendada, em análise e proposta aprovada" width="330">
 </p>
 
-<p align="center"><em>Figura 3 — Uso de ícones, cores e textos para comunicar estados das solicitações.</em></p>
+<p align="center"><em>Figura 2 — Uso de ícones, cores e textos para comunicar estados das solicitações.</em></p>
 
 
 
 <p align="center">
-  <img src="./imagens/perfil.png" alt="Tela de perfil com ícones de aparência, acessibilidade e preferências" width="330">
+  <img src="./img/perfil.png" alt="Tela de perfil com ícones de aparência, acessibilidade e preferências" width="330">
 </p>
 
-<p align="center"><em>Figura 4 — Ícones aplicados às opções de perfil e configurações.</em></p>
+<p align="center"><em>Figura 3 — Ícones aplicados às opções de perfil e configurações.</em></p>
 
 ## 6. Decisão sobre ilustrações
 
@@ -139,9 +122,11 @@ considerando custo, localização e disponibilidade. A repetição dos
 mesmos símbolos torna as ações previsíveis; ícones acompanhados de
 rótulos reduzem a necessidade de interpretação visual.
 
-As diretrizes registradas incluem: - Rótulos junto aos ícones
-importantes. - Estados identificados por ícone e texto, além da cor. -
-Alvos de toque de 48 px ou mais.
+As diretrizes registradas incluem:
+- Rótulos junto aos ícones
+importantes.
+- Estados identificados por ícone e texto, além da cor.
+- Alvos de toque de 48 px ou mais.
 
 ## 8. Conclusão
 
