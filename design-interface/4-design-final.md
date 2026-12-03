@@ -32,7 +32,9 @@ acessibilidade.
 
 ## 3. Protótipo interativo
 
-**Link do protótipo do onboarding:** [Acessar fluxo de onboarding no Figma](https://www.figma.com/proto/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=6-4493&p=f&t=9IuetM505qzERbq0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A4493&show-proto-sidebar=1)
+**Link do projeto do LocH** [Acessar o projeto no Figma](https://www.figma.com/design/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=0-1&p=f&t=IOCfwOJ5obiybzxv-0)
+
+**Link do protótipo do onboarding:** [Acessar protótipo de onboarding](https://www.figma.com/proto/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=6-4493&p=f&t=9IuetM505qzERbq0-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=6%3A4493&show-proto-sidebar=1)
 
 **Link do protótipo (claro):** [Acessar protótipo no tema claro](https://www.figma.com/proto/A2EmRwMBofyqvxjWCSVBf2/LocH---Prot%C3%B3tipo-Interativo?node-id=11-14377&t=XMg6TUHCGgVUctP1-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=11%3A14377&show-proto-sidebar=1)
 
