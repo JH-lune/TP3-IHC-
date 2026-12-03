@@ -81,7 +81,7 @@ Todos os pares de texto passam do nível AA (4,5:1) e a maioria chega ao AAA (7:
 
 *Teste dos pares principais no WebAIM Contrast Checker.*
 
-**Limitações:** a borda dos campos (`#D6D6D6`) tem 1,5:1 no tema claro e 1,6:1 no escuro, abaixo dos cerca de 3:1 recomendados pela WCAG para identificar o limite de um campo.
+**Limitações:** a borda dos campos (`#D6D6D6` no claro e `#2E3E37` no escuro) tem 1,5:1 no tema claro e 1,6:1 no escuro, abaixo dos cerca de 3:1 recomendados pela WCAG para identificar o limite de um campo.
 
 | Ponto de atenção | Valor medido | Referência da WCAG |
 |---|---|---|
