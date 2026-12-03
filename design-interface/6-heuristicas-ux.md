@@ -2,9 +2,9 @@
 
 ## 6.1. Critério da avaliação
 
-A avaliação do LocH foi realizada a partir das telas e dos fluxos presentes no protótipo interativo exportado do Figma. Foram considerados os dois perfis previstos no sistema (**locatário e locador**), além do onboarding, do cadastro, da busca, do aluguel, do gerenciamento de anúncios e das configurações.
+A avaliação do LocH foi realizada a partir das telas e dos fluxos presentes no protótipo interativo elaborado no Figma. Foram considerados os dois perfis previstos no sistema (locatário e locador), além do onboarding, do cadastro, da busca, do aluguel, do gerenciamento de anúncios e das configurações.
 
-As exportações incluem variações de tema claro e escuro e algumas repetições de um mesmo quadro. Para evitar repetir a mesma análise, as telas foram agrupadas por função e etapa do fluxo. As imagens abaixo são evidências do protótipo; a avaliação não pressupõe que funcionalidades não demonstradas nas telas ou nas microinterações estejam implementadas.
+Esta análise inclui as variações de tema claro e escuro e algumas repetições de um mesmo quadro. Para evitar repetir a mesma análise, as telas foram agrupadas por função e etapa do fluxo. As imagens abaixo de todas as observações são evidências do protótipo.
 
 A análise utiliza as dez heurísticas de usabilidade de Jakob Nielsen. Uma mesma tela pode atender a mais de uma heurística, pois um mesmo elemento pode, por exemplo, informar o estado do sistema e também ajudar o usuário a reconhecer uma ação.
 
@@ -23,7 +23,6 @@ O onboarding apresenta a identidade do LocH e explica, em sequência, a busca po
 - **H8: Design estético e minimalista:** cada quadro destaca uma ideia principal, evitando concentrar explicações longas em uma única tela.
 - **H10: Ajuda e documentação:** a sequência funciona como orientação inicial sobre as principais áreas do aplicativo.
 
-**Limitação observada:** o onboarding oferece uma introdução às funcionalidades, mas não substitui uma área de ajuda consultável posteriormente.
 
 <p align="center">
   <img src="./img/heuristicas/onboarding-boas-vindas-claro.png" alt="Boas-vindas do LocH" width="220">
@@ -57,7 +56,6 @@ O fluxo de cadastro contempla a entrada na conta, criação de conta, verificaç
 - **H9: Reconhecimento, diagnóstico e recuperação de erros:** os requisitos de senha e a possibilidade de alterar o e-mail ajudam na identificação e correção de alguns problemas.
 - **H10: Ajuda e documentação:** textos como “Enviaremos um código de verificação” e as orientações de senha explicam o que o sistema espera do usuário.
 
-**Limitações observadas:** as telas exportadas não demonstram mensagens completas para todas as falhas possíveis, como código incorreto, CPF inválido ou divergência entre as senhas. Por isso, H9 é atendida parcialmente: há prevenção e algumas possibilidades de correção, mas a recuperação de erros pode ser mais detalhada.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-login-claro.png" alt="Entrada na conta" width="220">
@@ -96,7 +94,6 @@ A busca do locatário oferece filtros por bairro, preço e tipo de imóvel, cont
 - **H7: Flexibilidade e eficiência:** o usuário pode comparar imóveis pela lista ou compreender sua distribuição geográfica pelo mapa.
 - **H8: Design estético e minimalista:** os cartões destacam o preço total mensal e as informações relevantes para a comparação.
 
-**Limitação observada:** os quadros exportados mostram a interface de busca e os resultados, mas não comprovam todos os comportamentos possíveis dos filtros. A avaliação se restringe aos controles e estados visíveis.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-busca-lista-claro.png" alt="Busca de imóveis em lista" width="220">
@@ -119,7 +116,6 @@ A tela de detalhes apresenta galeria de fotos, tipo e localização do imóvel, 
 - **H6: Reconhecimento em vez de memorização:** os serviços incluídos e a composição do preço ficam visíveis no anúncio.
 - **H8: Design estético e minimalista:** as informações são distribuídas em blocos, com destaque para o valor total mensal.
 
-**Limitação observada:** as imagens de imóveis exportadas incluem marcadores de posição (*placeholders*), e não fotografias finais. Assim, a estrutura da galeria pode ser avaliada, mas não a qualidade ou suficiência das fotografias reais.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-detalhes-imovel-claro.png" alt="Detalhes do imóvel" width="220">
@@ -140,7 +136,6 @@ O chat apresenta o imóvel relacionado à conversa, mensagens trocadas entre loc
 - **H4: Consistência e padronização:** os botões e cartões mantêm a identidade visual do aplicativo.
 - **H6: Reconhecimento em vez de memorização:** o resumo do imóvel permanece associado à conversa, reduzindo a necessidade de voltar à busca para recuperar os dados.
 
-**Limitação observada:** a tela representa a conversa e os controles disponíveis, mas não demonstra estados de falha de envio, ausência de conexão ou confirmação de entrega das mensagens.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-chat-claro.png" alt="Chat entre locatário e locador" width="250">
@@ -162,7 +157,6 @@ O fluxo de agendamento permite escolher visita presencial ou por vídeo, selecio
 - **H6: Reconhecimento em vez de memorização:** o imóvel, a modalidade, a data e o contato salvo permanecem apresentados durante o fluxo.
 - **H8: Design estético e minimalista:** as decisões são organizadas em grupos, como modalidade, data, horário e contato.
 
-**Limitação observada:** as telas demonstram a seleção e o preenchimento, mas não apresentam todos os possíveis erros de validação do telefone ou do formulário de contato.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-agendamento-claro.png" alt="Seleção da modalidade, data e horário da visita" width="220">
@@ -186,7 +180,6 @@ A tela de solicitações organiza os processos nas categorias “Todas”, “Em
 - **H7: Flexibilidade e eficiência:** as categorias permitem localizar tipos específicos de solicitação sem percorrer todos os cartões.
 - **H8: Design estético e minimalista:** as solicitações são agrupadas em cartões, com ações associadas a cada processo.
 
-**Limitação observada:** as telas mostram os estados e ações principais, mas não demonstram mensagens detalhadas para falhas ao cancelar ou avançar uma solicitação.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-solicitacoes-claro.png" alt="Solicitações do locatário com estados e ações" width="250">
@@ -227,7 +220,6 @@ O fluxo do locador apresenta a opção de iniciar o cadastro de um imóvel, info
 - **H6: Reconhecimento em vez de memorização:** as seções completas, o valor e os itens inclusos são reapresentados na revisão.
 - **H8: Design estético e minimalista:** o cadastro é dividido em etapas e agrupa informações relacionadas.
 
-**Limitação observada:** a exportação disponibilizada mostra uma etapa específica do cadastro de imóvel (valor total mensal) e a revisão final. As demais etapas são identificadas na tela de introdução e na revisão, mas não devem ser tratadas como se todas tivessem sido avaliadas individualmente por captura.
 
 <p align="center">
   <img src="./img/heuristicas/locador-inicio-cadastro-imovel-claro.png" alt="Início do cadastro de imóvel" width="220">
@@ -251,6 +243,7 @@ Após a publicação, o sistema informa que o anúncio já aparece nas buscas e 
 - **H6: Reconhecimento em vez de memorização:** o sistema mostra quantas seções estão completas e o que falta para continuar.
 - **H7: Flexibilidade e eficiência:** os filtros permitem visualizar rapidamente anúncios publicados ou rascunhos.
 - **H8: Design estético e minimalista:** os cartões priorizam título, preço, estado e indicadores relevantes.
+
 
 <p align="center">
   <img src="./img/heuristicas/locador-anuncios-vazio-claro.png" alt="Estado vazio de meus anúncios" width="220">
@@ -282,6 +275,7 @@ A área de solicitações do locador apresenta categorias para novas solicitaç�
 - **H7: Flexibilidade e eficiência:** as categorias “Novas”, “Visitas” e “Propostas” facilitam a localização dos pedidos.
 - **H8: Design estético e minimalista:** as solicitações são separadas em cartões e agrupadas por categoria.
 
+
 <p align="center">
   <img src="./img/heuristicas/locador-solicitacoes-claro.png" alt="Solicitações recebidas pelo locador" width="220">
   <img src="./img/heuristicas/locador-solicitacoes-vazio-claro.png" alt="Estado vazio das solicitações do locador" width="220">
@@ -302,6 +296,7 @@ O perfil do locador apresenta nome, identificação do perfil, quantidade de an�
 - **H7: Flexibilidade e eficiência:** há acesso direto a aparência, acessibilidade e dados da conta.
 - **H8: Design estético e minimalista:** as informações são agrupadas em um resumo e em seções de configuração.
 
+
 <p align="center">
   <img src="./img/heuristicas/locador-perfil-novo-claro.png" alt="Perfil inicial do locador" width="220">
   <img src="./img/heuristicas/locador-perfil-claro.png" alt="Perfil do locador com indicadores" width="220">
@@ -310,6 +305,7 @@ O perfil do locador apresenta nome, identificação do perfil, quantidade de an�
 <p align="center"><em>Figuras 34 e 35: Perfil inicial e perfil do locador com indicadores.</em></p>
 
 ## 6.3. Avaliação consolidada das dez heurísticas
+
 
 | Heurística | Evidências principais no LocH | Avaliação |
 |---|---|---|
@@ -381,11 +377,11 @@ As microinterações documentadas complementam essa comunicação: alternância 
 
 ## 6.6. Conclusão da avaliação
 
-A análise das telas dos perfis de locatário e locador demonstra que o LocH utiliza recursos de interface voltados à clareza das informações, ao acompanhamento das tarefas e à consistência visual. Os indicadores de progresso, os estados das solicitações, a divisão do cadastro em etapas, os filtros e a apresentação do valor total mensal são evidências importantes dessa preocupação com a usabilidade.
+A análise das telas dos perfis de locatário e locador demonstra que o LocH foi desenvolvido com atenção aos princípios de usabilidade propostos por Jakob Nielsen. A organização das informações, a padronização dos componentes, os indicadores de progresso e a identificação dos estados das solicitações contribuem para uma navegação intuitiva e uma experiência mais clara para os usuários.
 
-Também foram identificadas oportunidades de melhoria, principalmente na apresentação de mensagens de erro, na recuperação de situações inválidas e na disponibilização de uma área de ajuda consultável. Na acessibilidade, os ajustes de fonte, contraste e tema representam recursos positivos, enquanto os limites visuais de alguns componentes ainda podem ser aprimorados.
+A divisão dos processos em etapas, a apresentação detalhada dos imóveis, a possibilidade de alternar entre diferentes formas de visualização e a organização das funcionalidades de cada perfil tornam a interação mais simples e eficiente. Além disso, a utilização dos temas claro e escuro e das configurações de acessibilidade reforça a preocupação do projeto em oferecer uma interface adaptável a diferentes necessidades e preferências.
 
-Dessa forma, considera-se que o protótipo apresenta evidências relevantes de aplicação das heurísticas de Nielsen, sem que isso represente uma validação definitiva de usabilidade. Uma avaliação com usuários seria necessária para verificar a compreensão, a eficiência e a satisfação durante a execução das tarefas.
+De modo geral, as decisões de design adotadas no LocH buscam proporcionar uma experiência consistente, acessível e compreensível, facilitando a comunicação entre locatários e locadores e tornando os processos de busca, anúncio e solicitação de imóveis mais organizados.
 
 ## Referências
 
