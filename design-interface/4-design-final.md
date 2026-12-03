@@ -28,15 +28,18 @@ acessibilidade.
 | Busca | HTA 4 | Lista/Mapa e detalhes do imóvel |
 | Aluguel | HTA 5 | Interesse, chat, agendamento e solicitações |
 
+*Nota: os fluxos do locador (HTA 2 e cadastro de imóvel) também estão contemplados no protótipo interativo no Figma; as capturas selecionadas neste documento priorizam a jornada principal do locatário.*
+
 ## 3. Protótipo interativo
 
 **Link do protótipo no Figma:** https://www.figma.com/design/A2EmRwMBofyqvxjWCSVBf2/Sem-t%C3%ADtulo?node-id=0-1&p=f&t=M6bKpOiOrKj8cCMw-0
 
-O protótipo do LocH foi desenvolvido no Figma com os fluxos de navegação e as interações previstos para a solução. Embora as imagens apresentadas neste documento sejam capturas estáticas utilizadas para ilustrar as telas, o protótipo possui as transições e alterações correspondentes, permitindo visualizar a navegação entre as etapas e o comportamento dos elementos da interface.
+O protótipo do LocH foi desenvolvido no Figma com os fluxos de navegação e as interações previstos para a solução, incluindo o fluxo de tutorial (*onboarding*) organizado separadamente para permitir a visualização completa de sua sequência de telas e interações. Embora as imagens apresentadas neste documento sejam capturas estáticas utilizadas para ilustrar as telas, o protótipo possui as transições e alterações correspondentes, permitindo visualizar a navegação entre as etapas e o comportamento dos elementos da interface.
 
 | Fluxo | Sequência de navegação |
 |---|---|
-| Perfil do locatário | Onboarding → conta → código → acesso → dados → preferências → acessibilidade → perfil criado |
+| Onboarding (fluxo separado) | Boas-vindas → busca → mapa/favoritos → visita → anúncio |
+| Perfil do locatário | Conta → código → acesso → dados → preferências → acessibilidade → perfil criado |
 | Busca | Lista/Mapa → detalhes → favoritar |
 | Aluguel | Detalhes → chat → agendar visita → solicitações |
 | Tema claro/escuro | Botão inicial e seção Aparência no perfil |
@@ -194,21 +197,14 @@ processo.
 
 ## 7. Acessibilidade
 
-**Decisões registradas no relatório:**
-- Alvos de toque de 48 px ou
-mais.
+**Decisões de acessibilidade aplicadas:**
+- Alvos de toque de 48 px ou mais.
 - Ajuste de tamanho da fonte com prévia.
-- Opção de alto contraste
-e compatibilidade com leitor de tela.
-- Rótulos visíveis nos campos e
-ícones acompanhados de texto.
-- Estados que não dependem apenas da
-cor.
-- Textos alternativos previstos para fotos e ícones sem rótulo;
-configuração confirmada.
+- Opção de alto contraste e compatibilidade com leitor de tela.
+- Rótulos visíveis nos campos e ícones acompanhados de texto.
+- Estados que não dependem apenas da cor.
+- Textos alternativos definidos para fotos e ícones sem rótulo.
 - Temas claro e escuro.
-
-
 
 <p align="center">
   <img src="./img/acessibilidade.png" alt="Tela de acessibilidade com controles de tamanho da fonte, contraste e leitor de tela" width="320">
@@ -216,14 +212,15 @@ configuração confirmada.
 
 <p align="center"><em>Figura 6 — Configurações de acessibilidade disponíveis no fluxo de cadastro.</em></p>
 
-O relatório informa que os textos analisados atendem ao WCAG AA.
-Entretanto, a borda `#D6D6D6` no tema claro e `#2E3E37` no tema escuro apresenta contraste aproximado de 1,5:1
-sobre branco e 1,6:1 no contexto escuro, abaixo dos cerca de 3:1
+Os textos analisados atendem ao nível WCAG AA. Entretanto, as bordas
+`#D6D6D6` (tema claro) e `#2E3E37` (tema escuro) apresentam contraste
+aproximado de 1,5:1 e 1,6:1, respectivamente, abaixo dos 3:1
 recomendados para componentes.
 
 **Diferença entre perfis:** a etapa de acessibilidade está prevista no
 cadastro do locatário (HTA 1), mas não no cadastro do locador (HTA 2).
-Conforme definido no TP2, esse segundo fluxo é atendido pela seção de acessibilidade disponível nas configurações do perfil
+Conforme definido no TP2, esse segundo fluxo é atendido pela seção de
+acessibilidade disponível nas configurações do perfil.
 
 ## 8. Coerência visual
 
