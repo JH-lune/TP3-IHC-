@@ -1,10 +1,10 @@
-# 6. Heurísticas de UX
+# LocH - Heurísticas de UX
 
 ## 6.1. Critério da avaliação
 
 A avaliação do LocH foi realizada a partir das telas e dos fluxos presentes no protótipo interativo elaborado no Figma. Foram considerados os dois perfis previstos no sistema (locatário e locador), além do onboarding, do cadastro, da busca, do aluguel, do gerenciamento de anúncios e das configurações.
 
-Esta análise inclui as variações de tema claro e escuro e algumas repetições de um mesmo quadro. Para evitar repetir a mesma análise, as telas foram agrupadas por função e etapa do fluxo. As imagens abaixo de todas as observações são evidências do protótipo.
+A análise considerou as variações de tema claro e escuro do protótipo. Para evitar repetições visuais, as telas foram agrupadas por função e etapa do fluxo, utilizando capturas no tema claro como evidência.
 
 A análise utiliza as dez heurísticas de usabilidade de Jakob Nielsen. Uma mesma tela pode atender a mais de uma heurística, pois um mesmo elemento pode, por exemplo, informar o estado do sistema e também ajudar o usuário a reconhecer uma ação.
 
@@ -334,6 +334,7 @@ Além dessa etapa, o projeto documenta as seguintes decisões:
 - **Leitor de tela:** indicação de compatibilidade com tecnologia assistiva.
 - **Comunicação redundante:** estados acompanhados por texto e ícone, além da cor.
 - **Temas:** disponibilização das aparências clara e escura.
+- **Texto alternativo:** previsão de descrições alternativas para fotos de imóveis e ícones sem rótulo.
 
 <p align="center">
   <img src="./img/heuristicas/locatario-acessibilidade-claro.png" alt="Tela de configurações de acessibilidade" width="250">
