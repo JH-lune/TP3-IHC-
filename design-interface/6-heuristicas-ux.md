@@ -10,7 +10,7 @@ A análise utiliza as dez heurísticas de usabilidade de Jakob Nielsen. Uma mesm
 
 ## 2. Avaliação das telas e dos fluxos
 
-### 2.1 Onboarding
+### 2.1. Onboarding
 
 O onboarding apresenta a identidade do LocH e explica, em sequência, a busca por imóveis, a visualização no mapa e nos favoritos, as possibilidades de visita e a opção de anunciar um imóvel.
 
@@ -39,7 +39,7 @@ O onboarding apresenta a identidade do LocH e explica, em sequência, a busca po
 
 <p align="center"><em>Figuras 4 e 5: Apresentação das possibilidades de visita e anúncio.</em></p>
 
-### 2.2.2. Cadastro e acesso do locatário
+### 2.2. Cadastro e acesso do locatário
 
 O fluxo de cadastro contempla a entrada na conta, criação de conta, verificação de código, criação de usuário e senha, preenchimento de dados pessoais, preferências, configurações de acessibilidade e confirmação de perfil criado.
 
@@ -80,7 +80,7 @@ O fluxo de cadastro contempla a entrada na conta, criação de conta, verificaç
 
 <p align="center"><em>Figuras 12 e 13: Configurações de acessibilidade e confirmação do cadastro.</em></p>
 
-### 2.2.3. Busca de imóveis: lista e mapa
+### 2.3. Busca de imóveis: lista e mapa
 
 A busca do locatário oferece filtros por bairro, preço e tipo de imóvel, contador de resultados, cartões com valor total mensal e alternância entre lista e mapa. O mapa apresenta marcadores de preço e a referência da UFAM.
 
@@ -102,7 +102,7 @@ A busca do locatário oferece filtros por bairro, preço e tipo de imóvel, cont
 
 <p align="center"><em>Figuras 14 e 15: Busca de imóveis nas visualizações em lista e mapa.</em></p>
 
-### 2.2.4. Detalhes do imóvel e favoritos
+### 2.4. Detalhes do imóvel e favoritos
 
 A tela de detalhes apresenta galeria de fotos, tipo e localização do imóvel, valor total mensal, divisão entre aluguel e encargos, serviços incluídos, características e ações para demonstrar interesse ou iniciar o contato. A área de favoritos reúne imóveis salvos e permite consultá-los posteriormente.
 
@@ -124,7 +124,7 @@ A tela de detalhes apresenta galeria de fotos, tipo e localização do imóvel, 
 
 <p align="center"><em>Figuras 16 e 17: Detalhes do imóvel e lista de favoritos.</em></p>
 
-### 2.2.5. Chat com o locador
+### 2.5. Chat com o locador
 
 O chat apresenta o imóvel relacionado à conversa, mensagens trocadas entre locatário e locador, campo para escrever uma mensagem e acesso ao anúncio e ao agendamento de visita.
 
@@ -143,7 +143,7 @@ O chat apresenta o imóvel relacionado à conversa, mensagens trocadas entre loc
 
 <p align="center"><em>Figura 18: Chat com o locador e resumo do imóvel relacionado à conversa.</em></p>
 
-### 2.2.6. Agendamento de visita e contato de emergência
+### 2.6. Agendamento de visita e contato de emergência
 
 O fluxo de agendamento permite escolher visita presencial ou por vídeo, selecionar data e horário e informar se o usuário mora em Itacoatiara. Para quem informa morar em outra cidade, é apresentado um formulário de contato de emergência. Após salvar o contato, seus dados são reapresentados de forma parcialmente mascarada na etapa de confirmação.
 
@@ -166,7 +166,7 @@ O fluxo de agendamento permite escolher visita presencial ou por vídeo, selecio
 
 <p align="center"><em>Figuras 19 a 21: Agendamento, preenchimento do contato de emergência e reapresentação do contato salvo.</em></p>
 
-### 2.2.7. Solicitações do locatário
+### 2.7. Solicitações do locatário
 
 A tela de solicitações organiza os processos nas categorias “Todas”, “Em análise”, “Visitas” e “Aprovadas”. Os cartões apresentam o imóvel, o estado da solicitação, informações de data e modalidade, além de ações como abrir chat, cancelar e prosseguir para assinatura.
 
@@ -187,7 +187,7 @@ A tela de solicitações organiza os processos nas categorias “Todas”, “Em
 
 <p align="center"><em>Figura 22: Solicitações do locatário e acompanhamento dos processos.</em></p>
 
-### 2.2.8. Perfil do locatário e configurações
+### 2.8. Perfil do locatário e configurações
 
 O perfil do locatário reúne identificação da conta, aparência, acessibilidade, dados pessoais, preferências de busca e opção de sair da conta. A aparência oferece as opções claro, escuro e sistema.
 
@@ -206,7 +206,7 @@ O perfil do locatário reúne identificação da conta, aparência, acessibilida
 
 <p align="center"><em>Figura 23: Perfil do locatário e acesso às configurações.</em></p>
 
-### 2.2.9. Fluxo do locador: início e cadastro de imóvel
+### 2.9. Fluxo do locador: início e cadastro de imóvel
 
 O fluxo do locador apresenta a opção de iniciar o cadastro de um imóvel, informa que o processo é dividido em seis etapas e permite adiar a tarefa. Nas etapas documentadas, o locador informa o valor total mensal e os itens incluídos, revisa os dados do anúncio e pode voltar para editar antes de publicar.
 
@@ -229,7 +229,7 @@ O fluxo do locador apresenta a opção de iniciar o cadastro de um imóvel, info
 
 <p align="center"><em>Figuras 24 a 26: Início do cadastro, preenchimento do valor e revisão do anúncio.</em></p>
 
-### 2.2.10. Publicação e gerenciamento de anúncios do locador
+### 2.10. Publicação e gerenciamento de anúncios do locador
 
 Após a publicação, o sistema informa que o anúncio já aparece nas buscas e oferece acesso aos anúncios ou a possibilidade de cadastrar outro imóvel. A área “Meus anúncios” apresenta filtros para todos, publicados e rascunhos, além de informações de desempenho e progresso dos cadastros incompletos. Também há um estado vazio para quem ainda não publicou imóveis.
 
@@ -260,7 +260,7 @@ Após a publicação, o sistema informa que o anúncio já aparece nas buscas e 
 
 <p align="center"><em>Figuras 30 e 31: Rascunhos e confirmação de publicação.</em></p>
 
-### 2.2.11. Solicitações do locador
+### 2.11. Solicitações do locador
 
 A área de solicitações do locador apresenta categorias para novas solicitações, visitas e propostas. Os cartões mostram o imóvel, o interessado, o estado do pedido e ações para aprovar visita, recusar, abrir chat ou consultar uma proposta. Também existe uma tela para quando ainda não há solicitações.
 
@@ -283,7 +283,7 @@ A área de solicitações do locador apresenta categorias para novas solicitaç�
 
 <p align="center"><em>Figuras 32 e 33: Solicitações recebidas e estado sem solicitações.</em></p>
 
-### 2.2.12. Perfil do locador
+### 2.12. Perfil do locador
 
 O perfil do locador apresenta nome, identificação do perfil, quantidade de anúncios publicados, interessados e visitas. Também reúne aparência, acessibilidade, dados pessoais, dados bancários e opção de sair da conta. O protótipo apresenta tanto o estado inicial, sem anúncios e interessados, quanto um estado com indicadores preenchidos.
 
@@ -356,7 +356,7 @@ Assim, apesar dos bons resultados de contraste dos textos, as bordas dos campos 
 
 **Observação sobre os perfis:** o fluxo de cadastro do locatário apresenta uma etapa dedicada à acessibilidade. No fluxo do locador, as configurações de acessibilidade são acessadas pelo perfil. Portanto, a adaptação não ocorre na mesma etapa para os dois perfis.
 
-## 4.5. Coerência visual e comunicabilidade
+## 5. Coerência visual e comunicabilidade
 
 A coerência visual é mantida pela aplicação recorrente da paleta verde, dos temas claro e escuro, da tipografia Poppins nos títulos e Nunito nos textos, dos cartões arredondados e da biblioteca Material Symbols Outlined.
 
@@ -376,7 +376,7 @@ A interface também utiliza signos metalinguísticos, isto é, elementos que exp
 
 As microinterações documentadas complementam essa comunicação: alternância entre tema claro e escuro, expansão dos dados de emergência, animação do botão Continuar, navegação por deslizamento lateral e alternância entre lista e mapa. Elas reforçam a previsibilidade e a continuidade da navegação.
 
-## 4.6. Conclusão da avaliação
+## 6. Conclusão da avaliação
 
 A análise das telas dos perfis de locatário e locador demonstra que o LocH foi desenvolvido com atenção aos princípios de usabilidade propostos por Jakob Nielsen. A organização das informações, a padronização dos componentes, os indicadores de progresso e a identificação dos estados das solicitações contribuem para uma navegação intuitiva e uma experiência mais clara para os usuários.
 
