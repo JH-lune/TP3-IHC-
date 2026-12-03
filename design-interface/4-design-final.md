@@ -60,7 +60,7 @@ As capturas deste documento servem como registro visual das telas, enquanto o pr
 -   **Perfil:** aparência, acessibilidade, dados pessoais, preferências
     de busca e opção de sair da conta.
 
-As capturas sugeridas representam cada fluxo.
+As capturas a seguir representam cada fluxo.
 
 
 <p align="center">
@@ -194,12 +194,19 @@ processo.
 
 ## 7. Acessibilidade
 
-**Decisões registradas no relatório:** - Alvos de toque de 48 px ou
-mais. - Ajuste de tamanho da fonte com prévia. - Opção de alto contraste
-e compatibilidade com leitor de tela. - Rótulos visíveis nos campos e
-ícones acompanhados de texto. - Estados que não dependem apenas da
-cor. - Textos alternativos previstos para fotos e ícones sem rótulo;
-configuração confirmada. - Temas claro e escuro.
+**Decisões registradas no relatório:**
+- Alvos de toque de 48 px ou
+mais.
+- Ajuste de tamanho da fonte com prévia.
+- Opção de alto contraste
+e compatibilidade com leitor de tela.
+- Rótulos visíveis nos campos e
+ícones acompanhados de texto.
+- Estados que não dependem apenas da
+cor.
+- Textos alternativos previstos para fotos e ícones sem rótulo;
+configuração confirmada.
+- Temas claro e escuro.
 
 
 
@@ -210,21 +217,13 @@ configuração confirmada. - Temas claro e escuro.
 <p align="center"><em>Figura 6 — Configurações de acessibilidade disponíveis no fluxo de cadastro.</em></p>
 
 O relatório informa que os textos analisados atendem ao WCAG AA.
-Entretanto, a borda `#D6D6D6` apresenta contraste aproximado de 1,5:1
+Entretanto, a borda `#D6D6D6` no tema claro e `#2E3E37` no tema escuro apresenta contraste aproximado de 1,5:1
 sobre branco e 1,6:1 no contexto escuro, abaixo dos cerca de 3:1
-recomendados para componentes. `#8A9892` é uma referência de cor mais
-escura.
-
-**Pontos para revisão nas capturas:** - Datas e horários indisponíveis
-aparecem em cinza e riscados; pode-se reforçar o estado com ícone ou
-rótulo. - Textos secundários pequenos e cinza precisam de verificação de
-contraste. - O botão de tema usa apenas um ícone de lua e precisa de
-descrição alternativa.
+recomendados para componentes.
 
 **Diferença entre perfis:** a etapa de acessibilidade está prevista no
 cadastro do locatário (HTA 1), mas não no cadastro do locador (HTA 2).
-Isso consta da definição do TP2; confirma a seção de
-acessibilidade no perfil que atende a esse segundo fluxo.
+Conforme definido no TP2, esse segundo fluxo é atendido pela seção de acessibilidade disponível nas configurações do perfil
 
 ## 8. Coerência visual
 
@@ -233,18 +232,6 @@ branco; as fontes Poppins para títulos e Nunito para o corpo; o painel
 em formato de folha; cantos arredondados; e a regra de ícones
 contornados/preenchidos. Esses elementos mantêm a identidade visual ao
 longo do aplicativo.
-                      
-## 9. Conferência dos requisitos da entrega
-
-| Requisito | Situação |
-|---|---|
-| Usabilidade, comunicabilidade e coerência visual | Documentadas |
-| Heurísticas de Nielsen | Documentadas; H9 parcial |
-| Acessibilidade | Documentada; contraste e textos alternativos |
-| Signos metalinguísticos | Documentados |
-| Protótipo interativo no Figma | Link e transições confirmadas |
-| Coerência com HTAs, MoLIC e sketches | Documentadas |
-| Microinterações (pasta 5 do repositório) | Não cobertas neste documento; exigem vídeos ou GIFs (md5) |
 
 **Referências:** Nielsen, J. *10 Usability Heuristics for User Interface
 Design*; WCAG 2.x (W3C); Material Design 3 (m3.material.io); De Souza,
