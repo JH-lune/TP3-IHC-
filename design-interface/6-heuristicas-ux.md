@@ -382,10 +382,3 @@ A análise das telas dos perfis de locatário e locador demonstra que o LocH foi
 A divisão dos processos em etapas, a apresentação detalhada dos imóveis, a possibilidade de alternar entre diferentes formas de visualização e a organização das funcionalidades de cada perfil tornam a interação mais simples e eficiente. Além disso, a utilização dos temas claro e escuro e das configurações de acessibilidade reforça a preocupação do projeto em oferecer uma interface adaptável a diferentes necessidades e preferências.
 
 De modo geral, as decisões de design adotadas no LocH buscam proporcionar uma experiência consistente, acessível e compreensível, facilitando a comunicação entre locatários e locadores e tornando os processos de busca, anúncio e solicitação de imóveis mais organizados.
-
-## Referências
-
-- NIELSEN, Jakob. *10 Usability Heuristics for User Interface Design*. Nielsen Norman Group.
-- W3C. *Web Content Accessibility Guidelines (WCAG)*.
-- GOOGLE. *Material Design 3*.
-- DE SOUZA, Clarisse Sieckenius. *The Semiotic Engineering of Human-Computer Interaction*.
