@@ -64,7 +64,7 @@ As capturas sugeridas representam cada fluxo.
 
 
 <p align="center">
-  <img src="./imagens/onboarding-busca.png" alt="Tela de onboarding que apresenta filtros e cartões de imóveis" width="320">
+  <img src="./img/onboarding-busca.png" alt="Tela de onboarding que apresenta filtros e cartões de imóveis" width="320">
 </p>
 
 <p align="center"><em>Figura 1 — Onboarding: apresentação da busca e das informações principais.</em></p>
@@ -72,7 +72,7 @@ As capturas sugeridas representam cada fluxo.
 
 
 <p align="center">
-  <img src="./imagens/busca-imoveis.png" alt="Tela de busca com filtros, alternância entre lista e mapa e cartões de imóveis" width="320">
+  <img src="./img/busca-imoveis.png" alt="Tela de busca com filtros, alternância entre lista e mapa e cartões de imóveis" width="320">
 </p>
 
 <p align="center"><em>Figura 2 — Busca de imóveis: filtros, localização, distância da UFAM e valor mensal.</em></p>
@@ -80,7 +80,7 @@ As capturas sugeridas representam cada fluxo.
 
 
 <p align="center">
-  <img src="./imagens/detalhes-imovel.png" alt="Tela de detalhes com valor mensal, encargos, serviços incluídos e ações" width="320">
+  <img src="./img/detalhes-imovel.png" alt="Tela de detalhes com valor mensal, encargos, serviços incluídos e ações" width="320">
 </p>
 
 <p align="center"><em>Figura 3 — Detalhes do imóvel: hierarquia das informações e ações disponíveis.</em></p>
@@ -88,7 +88,7 @@ As capturas sugeridas representam cada fluxo.
 
 
 <p align="center">
-  <img src="./imagens/agendamento-visita.png" alt="Tela de agendamento com modalidade, data, horário e aviso de indisponibilidade" width="320">
+  <img src="./img/agendamento-visita.png" alt="Tela de agendamento com modalidade, data, horário e aviso de indisponibilidade" width="320">
 </p>
 
 <p align="center"><em>Figura 4 — Agendamento: seleção de modalidade, data e horário.</em></p>
@@ -96,7 +96,7 @@ As capturas sugeridas representam cada fluxo.
 
 
 <p align="center">
-  <img src="./imagens/solicitacoes.png" alt="Tela de solicitações com filtros e diferentes estados de andamento" width="320">
+  <img src="./img/solicitacoes.png" alt="Tela de solicitações com filtros e diferentes estados de andamento" width="320">
 </p>
 
 <p align="center"><em>Figura 5 — Solicitações: acompanhamento visual dos estados do processo.</em></p>
@@ -204,7 +204,7 @@ configuração confirmada. - Temas claro e escuro.
 
 
 <p align="center">
-  <img src="./imagens/acessibilidade.png" alt="Tela de acessibilidade com controles de tamanho da fonte, contraste e leitor de tela" width="320">
+  <img src="./img/acessibilidade.png" alt="Tela de acessibilidade com controles de tamanho da fonte, contraste e leitor de tela" width="320">
 </p>
 
 <p align="center"><em>Figura 6 — Configurações de acessibilidade disponíveis no fluxo de cadastro.</em></p>
